@@ -28,9 +28,9 @@
     "smoothscroll-polyfill": "^0.4.4"
   },
   "scripts": {
-    "start": "gatsby clean && gatsby develop",
+    "start": "node init && gatsby clean && gatsby develop",
     "develop": "gatsby clean && gatsby develop",
-    "build": "gatsby clean && gatsby build",
+    "build": "node init && gatsby clean && gatsby build",
     "deploy": "gatsby clean && gatsby build --prefix-paths && node deploy",
     "serve": "gatsby serve",
     "clean": "rimraf .cache public",
